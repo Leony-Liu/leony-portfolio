@@ -17,7 +17,6 @@
       <a class="rail-dot active" href="#overview" aria-label="项目简介"><span>Overview</span></a>
       <a class="rail-dot" href="#features" aria-label="核心系统"><span>System</span></a>
       <a class="rail-dot" href="#result" aria-label="项目成果"><span>Result</span></a>
-      <a class="rail-dot" href="#ability" aria-label="能力总结"><span>Ability</span></a>
     </nav>
     <p class="rail-meta">Project Detail</p>
   </aside>
@@ -60,13 +59,11 @@
         <aside class="detail-toc" aria-label="项目内容目录">
           <a href="#overview">项目简介</a>
           <a href="#background">项目背景</a>
-          <a href="#responsibility">我的职责</a>
           <a href="#features">核心系统</a>
           <a href="#gallery">图片展示</a>
-          <a href="#video">视频展示</a>
+          <a href="#video">实机演示</a>
           <a href="#solution">问题与解决</a>
           <a href="#result">结果与复盘</a>
-          <a href="#ability">能力总结</a>
         </aside>
 
         <div class="detail-content">
@@ -78,18 +75,9 @@
             <h2>项目背景</h2>
             <p>我希望把卡牌构筑、近战战斗与搜打撤的风险管理结合起来，让“打什么、怎么打、何时撤”成为玩家持续判断的核心。项目经历了从 Unity 到 Godot 的技术路线调整。</p>
           </section>
-          <section id="responsibility" class="detail-section">
-            <h2>我的职责</h2>
-            <ul class="check-list">
-              <li>撰写游戏设计文档与技术文档，定义战斗、卡牌、房间与撤离规则。</li>
-              <li>设计武器差异、卡牌效果、敌人类型和房间探索节奏。</li>
-              <li>在 Godot 中实现 UI、战斗流程、背包仓库、存档与基础关卡体验。</li>
-              <li>根据引擎迁移后的实现成本，调整系统拆分和任务优先级。</li>
-            </ul>
-          </section>
           <section id="features" class="detail-section">
             <h2>核心系统展示</h2>
-            <div class="feature-grid">
+            <div class="feature-grid single-column">
               <article><h3>卡牌战斗</h3><p>用卡牌表达行动、攻击、移动和资源消耗，让每回合决策具有明确代价。</p></article>
               <article><h3>武器差异</h3><p>围绕近战武器的距离、节奏和风险差异，建立不同打法的策略空间。</p></article>
               <article><h3>房间探索</h3><p>通过基础房间类型、敌人配置和资源奖励构成可测试的流程。</p></article>
@@ -97,22 +85,22 @@
             </div>
           </section>
           <section id="gallery" class="detail-section">
-            <h2>图片展示区域</h2>
+            <h2>图片展示</h2>
             <div class="gallery-grid">
               <figure><img src="../assets/images/project-card-system.svg" alt="卡牌战斗系统占位图"><figcaption>卡牌战斗系统展示占位</figcaption></figure>
               <figure><img src="../assets/images/placeholder-project.svg" alt="项目截图占位图"><figcaption>后续可替换为 Godot 实机截图</figcaption></figure>
             </div>
           </section>
           <section id="video" class="detail-section">
-            <h2>视频展示区域</h2>
-            <div class="video-shell">
-              <p>后续可将实机演示视频放入 <code>assets/videos/</code>，并在此处添加 video 标签。</p>
-              <div class="video-frame"><span>Gameplay Demo Video</span></div>
-            </div>
+            <h2>实机演示</h2>
+            <video class="detail-video" controls playsinline preload="metadata" width="2550" height="1374" aria-label="卡牌战斗与搜打撤玩法原型演示">
+              <source src="../assets/videos/card-battle-demo.mp4" type="video/mp4">
+              当前浏览器无法播放视频。<a href="../assets/videos/card-battle-demo.mp4">打开演示视频</a>。
+            </video>
           </section>
           <section id="solution" class="detail-section">
             <h2>遇到的问题与解决方案</h2>
-            <div class="solution-grid">
+            <div class="solution-grid single-column">
               <article><h3>玩法系统耦合度高</h3><p>将战斗、探索、存档、背包拆成独立模块，先保证核心战斗闭环可跑通。</p></article>
               <article><h3>引擎路线调整</h3><p>从 Unity 转向 Godot 后，重新梳理节点结构、输入逻辑和 UI 状态管理。</p></article>
             </div>
@@ -121,16 +109,8 @@
             <h2>项目结果与复盘</h2>
             <p>目前已完成完整用户界面、2 种武器、41 张卡牌、完整卡牌战斗系统、1 个可测试体验流程、自制视觉风格系统、背包仓库、角色独立存档、5 类房间与 5 种敌人。</p>
           </section>
-          <section id="ability" class="detail-section">
-            <h2>展示出的能力总结</h2>
-            <div class="summary-grid">
-              <article><h3>系统拆解</h3><p>能把抽象玩法拆成规则、资源、敌人、房间和反馈模块。</p></article>
-              <article><h3>原型落地</h3><p>能将设计文档推进为可运行 Demo，并根据实现情况调整设计。</p></article>
-            </div>
-          </section>
           <div class="detail-actions">
             <a class="button button-dark" href="../index.html#projects">返回项目列表</a>
-            <a class="button button-light" href="../assets/resume/resume.pdf" download>下载简历</a>
           </div>
         </div>
       </div>

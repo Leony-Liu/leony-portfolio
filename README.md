@@ -41,7 +41,6 @@ python -m http.server 8000
 
 ## 后续替换内容
 
-- `assets/resume/resume.pdf` 已预留为简历下载文件；如简历更新，直接替换同名 PDF。
 - 将 `assets/images/` 中的项目封面和截图替换为真实项目图片。
 - 将演示视频放入 `assets/videos/`，并在项目详情页的 `<video>` 占位代码中修改路径。
 - 在 `index.html` 中继续更新项目文案、B 站主页链接和个人网站链接。

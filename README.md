@@ -23,7 +23,7 @@ portfolio-site/
 │   ├── shared/
 │   │   └── images/               站点图标、签名、备用标志和通用占位图
 │   └── projects/
-│       ├── card-battle/          ERGATOXIN
+│       ├── card-battle/          不烬灯火 EVERFLAME
 │       │   ├── images/
 │       │   └── videos/
 │       ├── culture-app/          不朽之容：子开

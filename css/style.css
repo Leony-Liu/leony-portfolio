@@ -203,6 +203,8 @@ main,
 }
 
 .hero {
+  position: relative;
+  overflow: clip;
   margin-left: calc(-1 * var(--rail));
   padding-left: var(--rail);
   /* Clip the viewport-fixed photo at the moving edge of the intro. */
@@ -226,6 +228,18 @@ main,
     linear-gradient(rgba(6, 17, 33, .62), transparent 22%),
     linear-gradient(90deg, rgba(6, 17, 33, .62), transparent 72%),
     url("../assets/home/images/hero-western-sichuan.webp") 36% 30% / cover no-repeat;
+}
+
+.hero-watermark {
+  position: absolute;
+  right: clamp(18px, 3vw, 44px);
+  bottom: clamp(18px, 3vw, 40px);
+  width: clamp(220px, 23vw, 320px);
+  /* Offset the transparent margins of the original signature. */
+  transform: translate(25%, 31%);
+  opacity: .56;
+  pointer-events: none;
+  user-select: none;
 }
 
 @keyframes intro-fade {

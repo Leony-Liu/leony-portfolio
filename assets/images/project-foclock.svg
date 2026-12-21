@@ -13,5 +13,5 @@
   <path d="M480 210H558M648 210H726M480 370H558M648 370H726" stroke="#111111" stroke-width="8" stroke-linecap="square"/>
   <path d="M452 510H754" stroke="#111111" stroke-width="12" stroke-linecap="square"/>
   <path d="M452 544H620" stroke="#8E8E88" stroke-width="8" stroke-linecap="square"/>
-  <text x="452" y="118" fill="#111111" font-family="Arial, sans-serif" font-size="30" font-weight="700">FocLock UI/UX</text>
+  <text x="452" y="118" fill="#111111" font-family="Arial, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700">FocLock集钟</text>
 </svg>

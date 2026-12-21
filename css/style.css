@@ -227,6 +227,10 @@ h1 {
   letter-spacing: 0;
 }
 
+.hero-copy > h1 {
+  text-indent: -0.09em;
+}
+
 h1 span {
   color: transparent;
   -webkit-text-stroke: 1.5px var(--ink);
@@ -569,6 +573,10 @@ h3 {
 
 .detail-hero h1 {
   font-size: clamp(50px, 9vw, 118px);
+}
+
+.detail-hero .detail-hero-title-long {
+  font-size: clamp(32px, 6vw, 90px);
 }
 
 .detail-cover {

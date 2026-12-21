@@ -1,6 +1,6 @@
 # Portfolio
 
-一个用于求职面试展示的个人作品集静态网站。网站以黑白灰极简风格为主，重点展示 Leony 的个人定位、项目经历、项目详情、截图视频占位、简历下载与联系方式。
+Leony 的个人作品集静态网站，展示个人介绍、项目经历、图片、演示视频与联系方式。
 
 ## 目录结构
 
@@ -17,13 +17,21 @@ portfolio-site/
 ├── js/
 │   └── main.js
 ├── assets/
-│   ├── images/
-│   │   ├── placeholder-project.jpg
-│   │   ├── avatar-or-logo.png
-│   │   └── project-*.svg
-│   ├── videos/
-│   └── resume/
-│       └── resume.pdf
+│   ├── home/                     首页
+│   │   ├── images/               首屏背景照片与备用插图
+│   │   └── documents/            简历（页面未链接）
+│   ├── shared/
+│   │   └── images/               站点图标、签名、备用标志和通用占位图
+│   └── projects/
+│       ├── card-battle/          ERGATOXIN
+│       │   ├── images/
+│       │   └── videos/
+│       ├── culture-app/          不朽之容：子开
+│       │   └── images/
+│       ├── foclock/              FocLock 集钟
+│       │   └── images/
+│       └── vr-cage/              VR Cage
+│           └── images/
 └── README.md
 ```
 
@@ -39,11 +47,12 @@ python -m http.server 8000
 
 然后访问 `http://localhost:8000`。
 
-## 后续替换内容
+## 素材管理
 
-- 将 `assets/images/` 中的项目封面和截图替换为真实项目图片。
-- 将演示视频放入 `assets/videos/`，并在项目详情页的 `<video>` 占位代码中修改路径。
-- 在 `index.html` 中继续更新项目文案、B 站主页链接和个人网站链接。
+- 先按归属选择 `home`、`shared` 或 `projects/<项目名>`，再按需创建 `images`、`videos`、`documents`。项目目录与详情页文件名去掉 `.html` 后一致。首页引用项目素材时直接使用项目目录中的文件。
+- 文件名用小写英文和短横线，单个文件按用途命名，如 `hero-western-sichuan.webp`、`gameplay-demo.mp4`。轮播图按“板块-两位序号-内容”命名，如 `lofi-02-screen-flows.png`。
+- 子开的图片前缀依次为 `fieldwork`（田野调查）、`concept`（概念设计）、`lofi`（低保真原型）、`interactive`（可交互原型）、`architecture`（程序架构）。
+- 首页引用从 `assets/` 开始，详情页从 `../assets/` 开始。轮播顺序由 HTML 中的排列决定。新增或改名时同步更新图片的 `src` 与放大链接的 `href`，视频也要同步更新播放源和备用链接。
 
 ## 部署建议
 

@@ -1,21 +1,5 @@
-const navToggle = document.querySelector(".nav-toggle");
-const topnav = document.querySelector(".topnav");
 const anchorLinks = document.querySelectorAll('a[href^="#"]');
-const navLinks = document.querySelectorAll(".topnav a[href^='#'], .rail-dot[href^='#'], .detail-toc a[href^='#']");
-
-if (navToggle && topnav) {
-  navToggle.addEventListener("click", () => {
-    const isOpen = topnav.classList.toggle("is-open");
-    navToggle.setAttribute("aria-expanded", String(isOpen));
-  });
-
-  topnav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      topnav.classList.remove("is-open");
-      navToggle.setAttribute("aria-expanded", "false");
-    });
-  });
-}
+const navLinks = document.querySelectorAll(".rail-dot[href^='#'], .detail-toc a[href^='#']");
 
 anchorLinks.forEach((link) => {
   link.addEventListener("click", (event) => {
@@ -26,7 +10,7 @@ anchorLinks.forEach((link) => {
     if (!target) return;
 
     event.preventDefault();
-    target.scrollIntoView({ behavior: "smooth", block: "start" });
+    target.scrollIntoView({ block: "start" });
     history.pushState(null, "", targetId);
   });
 });
@@ -37,9 +21,19 @@ const navSections = Array.from(document.querySelectorAll("section[id]"))
 
 if (navSections.length) {
   let activeId;
+  const intro = document.querySelector(".home #intro");
+  const railMeta = document.querySelector(".home .rail-meta");
 
   function updateActiveSection() {
     const scroller = document.scrollingElement;
+    if (intro) {
+      const { bottom } = intro.getBoundingClientRect();
+      if (railMeta) {
+        const label = railMeta.getBoundingClientRect();
+        railMeta.classList.toggle("over-projects", bottom < label.top + label.height / 2);
+      }
+      document.body.classList.toggle("over-intro", bottom > window.innerHeight * 0.76);
+    }
     const atBottom = scroller.scrollTop > 0 &&
       scroller.scrollHeight - scroller.clientHeight - scroller.scrollTop <= 1;
     const currentSection = atBottom ? navSections.at(-1) : navSections.findLast((section) => {

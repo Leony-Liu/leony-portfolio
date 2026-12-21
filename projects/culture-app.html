@@ -27,21 +27,21 @@
 
   <main class="detail-main">
     <section class="section detail-hero">
-      <div class="container detail-hero-grid">
+      <div class="container detail-hero-grid detail-hero-grid-with-logo">
+        <a class="back-link" href="../index.html#projects">← 返回首页项目区</a>
         <div>
-          <a class="back-link" href="../index.html#projects">← 返回首页项目区</a>
           <h1 class="detail-hero-title-long">不朽之容：子开</h1>
           <p class="hero-desc">这是一项学术研究项目，旨在探索与墓葬相关信息建立联系、进行解读与呈现的新方法，尤其聚焦于邙山墓葬区。该项目致力于重新发掘并呈现历史个体的生命历程、来世及延续，以及其中所蕴含的宁静与哀伤。</p>
         </div>
-        <img class="detail-cover" src="../assets/images/project-culture-app.svg" alt="不朽之容：子开项目封面">
+        <img class="detail-hero-logo" src="../assets/images/culture-app-logo.svg" alt="" width="1024" height="1024">
       </div>
     </section>
 
     <section class="section compact-section">
       <div class="container info-grid" aria-label="项目基本信息">
         <div><span>项目类型</span><strong>学术研究演示App</strong></div>
-        <div><span>完成时间</span><strong>2025.7 - 2026.12</strong></div>
-        <div><span>我的角色</span><strong>UX设计、程序架构</strong></div>
+        <div><span>项目历时</span><strong>2025.7 - 2026.12</strong></div>
+        <div><span>主要职责</span><strong>UX设计、程序架构</strong></div>
         <div><span>技术栈</span><strong>Figma、Android Studio</strong></div>
       </div>
     </section>
@@ -53,7 +53,6 @@
           <a href="#features">核心工作内容</a>
           <a href="#gallery">图片展示</a>
           <a href="#video">视频展示</a>
-          <a href="#solution">问题与解决</a>
           <a href="#result">项目结果</a>
         </aside>
         <div class="detail-content">
@@ -65,33 +64,98 @@
           <section id="features" class="detail-section">
             <h2>核心工作内容</h2>
             <div class="feature-grid single-column">
-              <article><h3>内容研究</h3><p>从历史人物关系、墓志材料与相关文献中提取可产品化的信息单元。</p></article>
+              <article class="fieldwork-feature">
+                <h3>田野调查</h3>
+                <div class="image-carousel" data-image-carousel role="group" aria-label="田野调查图片">
+                  <a data-carousel-slide data-image-preview href="../assets/images/culture-fieldwork-photos.png" aria-haspopup="dialog" aria-label="放大查看田野调查现场照片一览">
+                    <img src="../assets/images/culture-fieldwork-photos.png" alt="田野调查现场照片一览" loading="lazy">
+                  </a>
+                  <a data-carousel-slide data-image-preview href="../assets/images/culture-fieldwork-folders.png" aria-haspopup="dialog" aria-label="放大查看按行程整理的田野调查资料">
+                    <img src="../assets/images/culture-fieldwork-folders.png" alt="按行程整理的田野调查资料" loading="lazy">
+                  </a>
+                  <div class="image-carousel-controls" data-carousel-controls hidden>
+                    <button class="image-carousel-arrow" type="button" data-carousel-step="-1" aria-label="上一张"></button>
+                    <div class="image-carousel-dots" data-carousel-dots role="group" aria-label="选择图片"></div>
+                    <button class="image-carousel-arrow" type="button" data-carousel-step="1" aria-label="下一张"></button>
+                  </div>
+                </div>
+                <p>从历史人物关系、墓志材料与相关文献中提取可产品化的信息单元。</p>
+              </article>
               <article>
                 <h3>概念设计</h3>
                 <div class="image-carousel" data-image-carousel role="group" aria-label="概念设计图片">
-                  <div data-carousel-slide><img src="../assets/images/culture-concept-board.png" alt="概念设计白板及讨论记录" loading="lazy"></div>
-                  <div data-carousel-slide><img src="../assets/images/culture-concept-matrix.png" alt="概念设计整理表" loading="lazy"></div>
+                  <a data-carousel-slide data-image-preview href="../assets/images/culture-concept-board.png" aria-haspopup="dialog" aria-label="放大查看概念设计白板及讨论记录">
+                    <img src="../assets/images/culture-concept-board.png" alt="概念设计白板及讨论记录" loading="lazy">
+                  </a>
+                  <a data-carousel-slide data-image-preview href="../assets/images/culture-concept-matrix.png" aria-haspopup="dialog" aria-label="放大查看概念设计整理表">
+                    <img src="../assets/images/culture-concept-matrix.png" alt="概念设计整理表" loading="lazy">
+                  </a>
                   <div class="image-carousel-controls" data-carousel-controls hidden>
-                    <button class="image-carousel-arrow" type="button" data-carousel-step="-1" aria-label="上一张">←</button>
+                    <button class="image-carousel-arrow" type="button" data-carousel-step="-1" aria-label="上一张"></button>
                     <div class="image-carousel-dots" data-carousel-dots role="group" aria-label="选择图片"></div>
-                    <button class="image-carousel-arrow" type="button" data-carousel-step="1" aria-label="下一张">→</button>
+                    <button class="image-carousel-arrow" type="button" data-carousel-step="1" aria-label="下一张"></button>
                   </div>
                 </div>
                 <p>将人物、事件、地点、时间和文献证据整理为可浏览的结构。</p>
               </article>
-              <article><h3>产品概念</h3><p>把文化理解路径转化为 App 的功能模块和页面流程。</p></article>
+              <article>
+                <h3>低保真原型制作</h3>
+                <div class="image-carousel" data-image-carousel role="group" aria-label="低保真原型制作图片">
+                  <a data-carousel-slide data-image-preview href="../assets/images/culture-prototype-overview.png" aria-haspopup="dialog" aria-label="放大查看原型工作区全览">
+                    <img src="../assets/images/culture-prototype-overview.png" alt="原型工作区全览" loading="lazy">
+                  </a>
+                  <a data-carousel-slide data-image-preview href="../assets/images/culture-prototype-screen-flows.png" aria-haspopup="dialog" aria-label="放大查看低保真页面与交互流程">
+                    <img src="../assets/images/culture-prototype-screen-flows.png" alt="低保真页面与交互流程" loading="lazy">
+                  </a>
+                  <a data-carousel-slide data-image-preview href="../assets/images/culture-prototype-story-boards.png" aria-haspopup="dialog" aria-label="放大查看首页与各叙事章节的原型设计稿">
+                    <img src="../assets/images/culture-prototype-story-boards.png" alt="首页与各叙事章节的原型设计稿" loading="lazy">
+                  </a>
+                  <div class="image-carousel-controls" data-carousel-controls hidden>
+                    <button class="image-carousel-arrow" type="button" data-carousel-step="-1" aria-label="上一张"></button>
+                    <div class="image-carousel-dots" data-carousel-dots role="group" aria-label="选择图片"></div>
+                    <button class="image-carousel-arrow" type="button" data-carousel-step="1" aria-label="下一张"></button>
+                  </div>
+                </div>
+              </article>
+              <article>
+                <h3>可交互原型</h3>
+                <div class="image-carousel" data-image-carousel role="group" aria-label="可交互原型图片">
+                  <a data-carousel-slide data-image-preview href="../assets/images/culture-interactive-screens.png" aria-haspopup="dialog" aria-label="放大查看可交互原型界面">
+                    <img src="../assets/images/culture-interactive-screens.png" alt="可交互原型中的墓志、故事阅读、模型探索和地图界面" loading="lazy">
+                  </a>
+                  <a data-carousel-slide data-image-preview href="../assets/images/culture-interactive-device.png" aria-haspopup="dialog" aria-label="放大查看可交互原型真机画面">
+                    <img src="../assets/images/culture-interactive-device.png" alt="在手机上运行的原型首页与墓志页面" loading="lazy">
+                  </a>
+                  <div class="image-carousel-controls" data-carousel-controls hidden>
+                    <button class="image-carousel-arrow" type="button" data-carousel-step="-1" aria-label="上一张"></button>
+                    <div class="image-carousel-dots" data-carousel-dots role="group" aria-label="选择图片"></div>
+                    <button class="image-carousel-arrow" type="button" data-carousel-step="1" aria-label="下一张"></button>
+                  </div>
+                </div>
+              </article>
+              <article>
+                <h3>程序架构</h3>
+                <a class="architecture-preview" data-image-preview href="../assets/images/culture-program-architecture.png" aria-haspopup="dialog" aria-label="放大查看程序架构与运行预览">
+                  <img src="../assets/images/culture-program-architecture.png" alt="Android Studio 中的项目模块、内容数据模型和应用运行预览" loading="lazy">
+                </a>
+                <p>把文化理解路径转化为 App 的功能模块和页面流程。</p>
+              </article>
               <article><h3>用户测试</h3><p>通过小范围测试验证信息表达是否清楚、路径是否易理解。</p></article>
             </div>
           </section>
           <section id="gallery" class="detail-section"><h2>图片展示区域</h2><div class="gallery-grid"><figure><img src="../assets/images/project-culture-app.svg" alt="不朽之容：子开信息架构示意图"><figcaption>不朽之容：子开的信息架构示意</figcaption></figure><figure><img src="../assets/images/placeholder-project.svg" alt="原型页面占位图"><figcaption>后续可替换为低保真原型页面</figcaption></figure></div></section>
           <section id="video" class="detail-section"><h2>视频展示区域</h2><div class="video-shell"><div class="video-frame"><span>《不朽之容：子开》原型演示待补充</span></div></div></section>
-          <section id="solution" class="detail-section"><h2>遇到的问题与解决方案</h2><div class="solution-grid"><article><h3>历史材料理解门槛高</h3><p>先拆解人物、事件和证据关系，再用页面路径引导用户逐步理解。</p></article><article><h3>内容与产品目标容易脱节</h3><p>用“用户需要看懂什么”反推内容层级，而不是简单堆叠资料。</p></article></div></section>
           <section id="result" class="detail-section"><h2>项目结果</h2><p>目前完成从研究问题、内容结构、产品概念到交互方案的完整项目过程，形成 35 个页面，并完成一次校内小范围用户测试。</p></section>
           <div class="detail-actions"><a class="button button-dark" href="../index.html#projects">返回项目列表</a></div>
         </div>
       </div>
     </section>
   </main>
+  <dialog class="image-viewer" data-image-viewer aria-label="图片查看器">
+    <form method="dialog">
+      <button class="image-viewer-close" type="submit" aria-label="关闭图片查看器" autofocus>×</button>
+    </form>
+  </dialog>
   <footer class="site-footer"><p>© 2026 刘弘懿 / Leony. Project detail.</p></footer>
   <script src="../js/main.js"></script>
 </body>

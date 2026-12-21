@@ -669,6 +669,10 @@ h3 {
   font-size: 17px;
 }
 
+.detail-section > p + p {
+  margin-top: 1em;
+}
+
 .check-list,
 .number-list {
   display: grid;
@@ -678,8 +682,7 @@ h3 {
 
 .feature-grid,
 .gallery-grid,
-.solution-grid,
-.summary-grid {
+.solution-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
@@ -690,8 +693,7 @@ h3 {
 }
 
 .feature-grid article,
-.solution-grid article,
-.summary-grid article {
+.solution-grid article {
   padding: 22px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -699,8 +701,7 @@ h3 {
 }
 
 .feature-grid h3,
-.solution-grid h3,
-.summary-grid h3 {
+.solution-grid h3 {
   font-size: 19px;
 }
 
@@ -893,7 +894,6 @@ code {
   .feature-grid,
   .gallery-grid,
   .solution-grid,
-  .summary-grid,
   .detail-toc {
     grid-template-columns: 1fr;
   }
